@@ -86,12 +86,6 @@ useHead({
             <p class="img-caption">Liquid damage is one of the most common — and most misunderstood — causes of permanent data loss. The right response in the first minutes matters enormously.</p>
           </div>
 
-          <!-- Burnt board — before photo -->
-          <div class="blog-image-block">
-            <img src="/blog-macbook-burnt-logic-board.jpg" alt="MacBook Pro logic board showing thermal damage and burnt solder mask from liquid damage short circuit" class="blog-img" />
-            <p class="img-caption">The logic board as it arrived at our lab — visible thermal damage to the solder mask with scarring around the affected area. This is what a short circuit from liquid damage looks like up close.</p>
-          </div>
-
           <h2 class="section-heading">The Phone Call We Get Too Often</h2>
 
           <p>In this case, it was a <strong>MacBook Pro 13-inch (EMC 3347)</strong> — one of Apple's most popular Intel-era laptops, known for its slim profile and tightly integrated logic board design. The customer did everything right: shut it down immediately, let it dry, took it to a professional repair shop. The shop ran it through an ultrasonic cleaning machine — a legitimate process that uses high-frequency sound waves to flush contaminants from a logic board.</p>
