@@ -27,6 +27,16 @@ const activeCategory = ref('All')
 
 const posts = [
   {
+    title: 'When the Repair Shop Fails: 100% Data Recovered from a Liquid-Damaged MacBook Pro with a Burnt Logic Board',
+    date: 'December 11, 2026',
+    category: 'Success Stories & Case Studies',
+    readTime: '10 min read',
+    desc: 'A MacBook Pro 13-inch (EMC 3347) — liquid damage, a burnt short next to the NAND chip, ultrasonic cleaning that failed. We drilled into the logic board, repaired the internal layer, and recovered 100% of the data.',
+    href: '/blog/liquid-damage-macbook-component-recovery',
+    image: '/mac-data-recovery-hero.webp',
+    icon: '💻'
+  },
+  {
     title: 'Seagate Barracuda Data Recovery: 1.2TB Recovered After Drive Was Opened at Home',
     date: 'October 20, 2026',
     category: 'Success Stories & Case Studies',
