@@ -227,12 +227,6 @@ useHead({
             <li><strong>Power injection</strong> — carefully delivering controlled power to specific board sections to access storage without fully powering the device</li>
           </ul>
 
-          <!-- Generated: lab technician -->
-          <div class="blog-image-block">
-            <img src="/blog-macbook-lab-technician.jpg" alt="Five Star Data Recovery technician performing component-level logic board repair under microscope" class="blog-img blog-img-full" />
-            <p class="img-caption">Component-level board repair requires specialized equipment, steady hands, and deep knowledge of the board's internal architecture. This is not repair shop work — it's data recovery surgery.</p>
-          </div>
-
           <p>Five Star Data Recovery's technicians are trained in all of these methods. We work on MacBook Pro logic boards — including M1, M2, M3, and Intel models — and have handled cases that other labs have turned away as unrecoverable.</p>
 
           <h2 class="section-heading">Frequently Asked Questions</h2>
