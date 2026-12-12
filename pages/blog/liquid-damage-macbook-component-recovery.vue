@@ -5,7 +5,7 @@ useSeoMeta({
   ogTitle: 'Liquid Damage MacBook Pro Data Recovery — When No Power Means No Problem',
   ogDescription: 'A MacBook Pro with liquid damage, a burnt logic board, and a failed ultrasonic cleaning — Five Star Data Recovery drilled into the board, repaired a shorted layer, and recovered 100% of the data.',
   ogUrl: 'https://www.fivestardatarecovery.com/blog/liquid-damage-macbook-component-recovery',
-  ogImage: 'https://www.fivestardatarecovery.com/mac-data-recovery-hero.webp',
+  ogImage: 'https://www.fivestardatarecovery.com/blog-macbook-burnt-logic-board.jpg',
   ogImageAlt: 'Liquid damage MacBook Pro logic board data recovery — Five Star Data Recovery',
   ogType: 'article',
   ogSiteName: 'Five Star Data Recovery',
@@ -88,6 +88,12 @@ useHead({
             <p class="img-caption">MacBook Pro 13-inch (EMC 3347) — liquid damage, burnt logic board, failed ultrasonic cleaning. We got the data back.</p>
           </div>
 
+          <!-- Burnt board — before photo -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-burnt-logic-board.jpg" alt="MacBook Pro logic board showing thermal damage and burnt solder mask from liquid damage short circuit" class="blog-img" />
+            <p class="img-caption">The logic board as it arrived at our lab — visible thermal damage to the solder mask with scarring around the affected area. This is what a short circuit from liquid damage looks like up close.</p>
+          </div>
+
           <h2 class="section-heading">The Phone Call We Get Too Often</h2>
 
           <p>In this case, it was a <strong>MacBook Pro 13-inch (EMC 3347)</strong> — one of Apple's most popular Intel-era laptops, known for its slim profile and tightly integrated logic board design. The customer did everything right: shut it down immediately, let it dry, took it to a professional repair shop. The shop ran it through an ultrasonic cleaning machine — a legitimate process that uses high-frequency sound waves to flush contaminants from a logic board.</p>
@@ -127,10 +133,10 @@ useHead({
 
           <p>There was a <strong>short circuit located directly next to the NAND chip</strong> — the component that stores your data on a MacBook Pro. The area around it was visually damaged: <strong>blacked and burnt</strong>, evidence of a significant electrical event that had occurred at some point during the liquid damage (likely when the machine attempted to power on with liquid still present).</p>
 
-          <!-- PHOTO PLACEHOLDER: Before photo — burnt/blacked area next to NAND chip -->
-          <!-- Vahan to provide: replace src below with actual before photo -->
-          <div class="photo-placeholder" v-if="false">
-            <p>[ Before photo — burnt NAND area — Vahan to provide ]</p>
+          <!-- Before — burnt area near NAND chip -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-burnt-logic-board.jpg" alt="Burnt and damaged area on MacBook Pro logic board next to NAND chip from liquid damage short circuit" class="blog-img" />
+            <p class="img-caption">The burnt, blacked-out area next to the NAND chip. This is the evidence of the short circuit event — visible thermal scarring on the solder mask, with damage extending into the board’s internal layers.</p>
           </div>
 
           <div class="callout-card danger">
@@ -145,10 +151,10 @@ useHead({
 
           <p>Our technicians made the decision to <strong>drill into the logic board</strong> to physically access the damaged internal layer.</p>
 
-          <!-- PHOTO PLACEHOLDER: After photo — logic board after drilling -->
-          <!-- Vahan to provide: replace src below with actual after photo -->
-          <div class="photo-placeholder" v-if="false">
-            <p>[ After photo — drill work on logic board — Vahan to provide ]</p>
+          <!-- Drilling — microscope photo 1 -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-drilling-microscope-1.jpg" alt="Microscope view of precision drilling into MacBook Pro logic board to access damaged internal PCB layer" class="blog-img" />
+            <p class="img-caption">Under the microscope: our technician drilling into the logic board to expose the damaged internal copper layer. The concentric rings show the multilayer PCB stack — each ring is a different layer of the board.</p>
           </div>
 
           <p>This is an extraordinarily precise process. MacBook Pro logic boards are multilayer PCBs — meaning they contain multiple stacked layers of copper traces laminated inside the board, each carrying different signals and power lines. Getting to the right layer without damaging adjacent traces or components requires:</p>
@@ -165,6 +171,12 @@ useHead({
           <h2 class="section-heading">Controlling the Power: Getting the Machine to a Recoverable State</h2>
 
           <p>After repairing the internal short, the MacBook Pro still wasn't in a state to simply boot up and run. The damage had been too extensive for that. What our technicians did next was <strong>temporarily control the power delivery</strong> to the machine — managing voltage and current in a way that allowed us to bring up the system just enough to access the storage.</p>
+
+          <!-- Drilling — microscope photo 2 -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-drilling-microscope-2.jpg" alt="Close-up microscope image of drilled MacBook Pro logic board showing repaired internal trace layer" class="blog-img" />
+            <p class="img-caption">A closer look at the drill site — showing the exposed internal trace layer and the precision required to reach the right depth without breaching adjacent layers. The shiny pad on the left is a ground connection point used during the repair.</p>
+          </div>
 
           <p>Think of it like this: we didn't need the MacBook to function perfectly. We didn't need it to boot macOS, connect to Wi-Fi, or run apps. We needed it alive long enough to reach the data. With the short repaired and power carefully managed, we were able to do exactly that.</p>
 
