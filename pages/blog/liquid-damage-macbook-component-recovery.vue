@@ -5,7 +5,7 @@ useSeoMeta({
   ogTitle: 'Liquid Damage MacBook Pro Data Recovery — When No Power Means No Problem',
   ogDescription: 'A MacBook Pro with liquid damage, a burnt logic board, and a failed ultrasonic cleaning — Five Star Data Recovery drilled into the board, repaired a shorted layer, and recovered 100% of the data.',
   ogUrl: 'https://www.fivestardatarecovery.com/blog/liquid-damage-macbook-component-recovery',
-  ogImage: 'https://www.fivestardatarecovery.com/blog-macbook-burnt-logic-board.jpg',
+  ogImage: 'https://www.fivestardatarecovery.com/blog-macbook-liquid-damage-hero.jpg',
   ogImageAlt: 'Liquid damage MacBook Pro logic board data recovery — Five Star Data Recovery',
   ogType: 'article',
   ogSiteName: 'Five Star Data Recovery',
@@ -22,7 +22,7 @@ useHead({
       '@type': 'BlogPosting',
       'headline': 'When the Repair Shop Fails: How Five Star Recovered 100% of Data from a Liquid-Damaged MacBook Pro with a Burnt Logic Board',
       'description': 'A MacBook Pro with liquid damage, a burnt logic board, and a failed ultrasonic cleaning — Five Star Data Recovery drilled into the board, repaired a shorted layer, and recovered 100% of the data.',
-      'image': 'https://www.fivestardatarecovery.com/mac-data-recovery-hero.webp',
+      'image': 'https://www.fivestardatarecovery.com/blog-macbook-liquid-damage-hero.jpg',
       'datePublished': '2026-12-11',
       'dateModified': '2026-12-11',
       'author': { '@type': 'Organization', 'name': 'Five Star Data Recovery', 'url': 'https://www.fivestardatarecovery.com' },
@@ -82,10 +82,8 @@ useHead({
 
           <!-- Hero image -->
           <div class="blog-image-block">
-            <img src="/mac-data-recovery-hero.webp" alt="MacBook Pro logic board data recovery — Five Star Data Recovery, Glendale CA" class="blog-img"
-                 srcset="/mac-data-recovery-hero-480.webp 480w, /mac-data-recovery-hero-720.webp 720w, /mac-data-recovery-hero-800.webp 800w"
-                 sizes="(max-width: 640px) calc(100vw - 48px), 800px" />
-            <p class="img-caption">MacBook Pro 13-inch (EMC 3347) — liquid damage, burnt logic board, failed ultrasonic cleaning. We got the data back.</p>
+            <img src="/blog-macbook-liquid-damage-hero.jpg" alt="MacBook Pro with water liquid damage — data recovery by Five Star Data Recovery, Glendale CA" class="blog-img" />
+            <p class="img-caption">Liquid damage is one of the most common — and most misunderstood — causes of permanent data loss. The right response in the first minutes matters enormously.</p>
           </div>
 
           <!-- Burnt board — before photo -->
@@ -270,7 +268,7 @@ useHead({
             </div>
             <div class="faq-item">
               <h3>What MacBook models can you recover from?</h3>
-              <p>We work on all MacBook Pro and MacBook Air models, including MacBook Pro 13-inch EMC 3347 (Intel, 2019), all Intel MacBook Pro models (2012–2020), and all Apple Silicon models (M1, M2, M3 — 2021–2024).</p>
+              <p>We work on all MacBook Pro and MacBook Air models — every generation, including the latest releases. Intel MacBook Pro (2012–2020), Apple Silicon M1, M2, M3, M4, and all current models as they release.</p>
             </div>
           </div>
 
@@ -353,7 +351,7 @@ useHead({
 .hero-bg-overlay {
   position: absolute;
   inset: 0;
-  background: url('/mac-data-recovery-hero.webp') center/cover no-repeat;
+  background: url('/blog-macbook-liquid-damage-hero.jpg') center/cover no-repeat;
   opacity: 0.12;
 }
 .hero-inner {
