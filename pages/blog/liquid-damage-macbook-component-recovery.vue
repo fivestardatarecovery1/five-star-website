@@ -111,6 +111,12 @@ useHead({
 
           <p>When liquid enters a MacBook Pro, the visible damage is almost never the whole story. Water, coffee, juice — any conductive liquid — creates bridges between components that shouldn't be connected. These bridges cause short circuits. Electricity takes the wrong path, components overheat, and in serious cases, the board itself burns.</p>
 
+          <!-- Generated: liquid corrosion close-up -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-liquid-corrosion.jpg" alt="MacBook Pro logic board with liquid damage corrosion spreading across copper traces" class="blog-img" />
+            <p class="img-caption">Liquid damage corrosion on a logic board — greenish-brown oxidation spreading across copper traces and components. Even after the device appears dry, the damage continues to spread.</p>
+          </div>
+
           <p>The tricky part: <strong>liquid damage is progressive.</strong> Even after the device is dry, corrosion continues to spread microscopically along circuit traces. What looked like a minor spill at first can quietly destroy critical pathways over days or weeks — especially if the device was powered on while still wet.</p>
 
           <p>This is why the "rice trick" and even professional ultrasonic cleaning sometimes fall short. They address the surface. They can't fix what's already burned.</p>
@@ -234,6 +240,12 @@ useHead({
             <li><strong>Direct chip-off recovery</strong> — physically removing the NAND chip and reading it with specialized equipment when the board cannot be repaired at all</li>
             <li><strong>Power injection</strong> — carefully delivering controlled power to specific board sections to access storage without fully powering the device</li>
           </ul>
+
+          <!-- Generated: lab technician -->
+          <div class="blog-image-block">
+            <img src="/blog-macbook-lab-technician.jpg" alt="Five Star Data Recovery technician performing component-level logic board repair under microscope" class="blog-img" />
+            <p class="img-caption">Component-level board repair requires specialized equipment, steady hands, and deep knowledge of the board's internal architecture. This is not repair shop work — it's data recovery surgery.</p>
+          </div>
 
           <p>Five Star Data Recovery's technicians are trained in all of these methods. We work on MacBook Pro logic boards — including M1, M2, M3, and Intel models — and have handled cases that other labs have turned away as unrecoverable.</p>
 
