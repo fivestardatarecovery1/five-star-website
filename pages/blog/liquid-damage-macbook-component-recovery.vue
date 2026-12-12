@@ -80,12 +80,6 @@ useHead({
             <p>That's when Five Star Data Recovery gets the call.</p>
           </div>
 
-          <!-- Hero image -->
-          <div class="blog-image-block">
-            <img src="/blog-macbook-liquid-damage-hero.jpg" alt="MacBook Pro with water liquid damage — data recovery by Five Star Data Recovery, Glendale CA" class="blog-img" />
-            <p class="img-caption">Liquid damage is one of the most common — and most misunderstood — causes of permanent data loss. The right response in the first minutes matters enormously.</p>
-          </div>
-
           <h2 class="section-heading">The Phone Call We Get Too Often</h2>
 
           <p>In this case, it was a <strong>MacBook Pro 13-inch (EMC 3347)</strong> — one of Apple's most popular Intel-era laptops, known for its slim profile and tightly integrated logic board design. The customer did everything right: shut it down immediately, let it dry, took it to a professional repair shop. The shop ran it through an ultrasonic cleaning machine — a legitimate process that uses high-frequency sound waves to flush contaminants from a logic board.</p>
@@ -105,7 +99,7 @@ useHead({
 
           <!-- Generated: liquid corrosion close-up -->
           <div class="blog-image-block">
-            <img src="/blog-macbook-liquid-corrosion.jpg" alt="MacBook Pro logic board with liquid damage corrosion spreading across copper traces" class="blog-img" />
+            <img src="/blog-macbook-liquid-corrosion.jpg" alt="MacBook Pro logic board with liquid damage corrosion spreading across copper traces" class="blog-img blog-img-full" />
             <p class="img-caption">Liquid damage corrosion on a logic board — greenish-brown oxidation spreading across copper traces and components. Even after the device appears dry, the damage continues to spread.</p>
           </div>
 
@@ -235,7 +229,7 @@ useHead({
 
           <!-- Generated: lab technician -->
           <div class="blog-image-block">
-            <img src="/blog-macbook-lab-technician.jpg" alt="Five Star Data Recovery technician performing component-level logic board repair under microscope" class="blog-img" />
+            <img src="/blog-macbook-lab-technician.jpg" alt="Five Star Data Recovery technician performing component-level logic board repair under microscope" class="blog-img blog-img-full" />
             <p class="img-caption">Component-level board repair requires specialized equipment, steady hands, and deep knowledge of the board's internal architecture. This is not repair shop work — it's data recovery surgery.</p>
           </div>
 
@@ -466,11 +460,18 @@ useHead({
 p { font-size: 1rem; color: #374151; line-height: 1.8; margin-bottom: 20px; }
 
 /* ── Images ── */
-.blog-image-block { margin: 32px 0; }
+.blog-image-block { margin: 32px 0; display: flex; flex-direction: column; align-items: center; }
 .blog-img {
-  width: 100%;
+  max-width: 100%;
+  max-height: 480px;
+  width: auto;
   border-radius: 10px;
   display: block;
+  object-fit: contain;
+}
+.blog-img.blog-img-full {
+  max-height: none;
+  width: 100%;
 }
 .img-caption {
   font-size: 0.82rem;
